@@ -1,0 +1,31 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TVP1.pl" group-title="Ogólne",TVP 1 HD
+http://192.168.1.20:6878/ace/getstream?id=d31d828052a432246e59e7d0d640bd55a64f1859&.mp4
+
+#EXTINF:-1 tvg-id="TVP2.pl" group-title="Ogólne",TVP 2 HD
+http://192.168.1.20:6878/ace/getstream?id=dad9d9e595bcfd251469ed58d380e53bfb46bb18&.mp4
+
+#EXTINF:-1 tvg-id="TVN.pl" group-title="Filmy/Seriale",TVN HD
+http://192.168.1.20:6878/ace/getstream?id=87ea602f75b96aebc06bdc96b135e21756706702&.mp4
+
+#EXTINF:-1 tvg-id="TVN24.pl" group-title="Informacyjne",TVN24 HD
+http://192.168.1.20:6878/ace/getstream?id=b40887a75fbb511f95a43c33b24e058b3050143d&.mp4
+
+#EXTINF:-1 tvg-id="ElevenSports1.pl" group-title="Sport",Eleven Sports 1 4K
+http://192.168.1.20:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652&.mp4
+
+#EXTINF:-1 tvg-id="HBO.pl" group-title="Filmy/Seriale",HBO HD
+http://192.168.1.20:6878/ace/getstream?id=bb497b248bb728dbe27f731f084e06462c05a04c&.mp4
+
+#EXTINF:-1 tvg-id="Discovery.pl" group-title="Dokumentalne",Discovery HD
+http://192.168.1.20:6878/ace/getstream?id=54f740398543ea683c38dfff3414e20763c3fb06&.mp4
+
+#EXTINF:-1 tvg-id="DisneyChannel.pl" group-title="Dziecięce",Disney Channel HD
+http://192.168.1.20:6878/ace/getstream?id=84182cef3cbf5683df3dbf5050fe405e8c45fecf&.mp4
+
+#EXTINF:-1 tvg-id="MTVLive.pl" group-title="Muzyka",MTV Live HD
+http://192.168.1.20:6878/ace/getstream?id=d8dde4a3b7964a19f144c5ac4c516933831ce782&.mp4
+
+#EXTINF:-1 tvg-id="KinoPolska.pl" group-title="Filmy/Seriale",Kino Polska HD
+http://192.168.1.20:6878/ace/getstream?id=efc4c4da6ba777391a4c66f923c82afb557b4ccb&.mp4
